@@ -86,6 +86,56 @@
         "Vanilla JS",
         "Google Fonts"
       ]
+    },
+    {
+      "name": "Fashion Startup",
+      "description": "Premium collection website showcasing luxury, fashion.",
+      "folder": "Fashion-Startup",
+      "tags": [
+        "luxury",
+        "fashion"
+      ],
+      "author": "arsh0coder",
+      "previewImage": "./templates/Fashion-Startup/assets/images/cover.png",
+      "liveUrl": "Fashion-Startup/index.html",
+      "sourceUrl": "https://github.com/webhub/Fashion-Startup",
+      "license": "MIT",
+      "created": "2025-09-06",
+      "featured": true,
+      "category": "Business",
+      "difficulty": "Intermediate",
+      "techStack": [
+        "HTML",
+        "Tailwind CSS",
+        "Font Awesome",
+        "Vanilla JS",
+        "Google Fonts"
+      ]
+    },
+    {
+      "name": "Streetwear Culture",
+      "description": "Premium collection website showcasing luxury, fashion.",
+      "folder": "Streetwear-Culture",
+      "tags": [
+        "luxury",
+        "fashion"
+      ],
+      "author": "arsh0coder",
+      "previewImage": "./templates/Streetwear-Culture/assets/images/cover.png",
+      "liveUrl": "Streetwear-Culture/index.html",
+      "sourceUrl": "https://github.com/webhub/Streetwear-Culture",
+      "license": "MIT",
+      "created": "2025-09-06",
+      "featured": true,
+      "category": "Business",
+      "difficulty": "Intermediate",
+      "techStack": [
+        "HTML",
+        "Tailwind CSS",
+        "Font Awesome",
+        "Vanilla JS",
+        "Google Fonts"
+      ]
     }
   ]
 }
